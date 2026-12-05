@@ -4,6 +4,8 @@
  */
 package VistaControl;
 
+import java.util.NoSuchElementException;
+
 /**
  * Punto de entrada del proyecto UnionSelva.
  *

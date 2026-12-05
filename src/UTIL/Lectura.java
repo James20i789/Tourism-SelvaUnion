@@ -7,8 +7,11 @@ package UTIL;
 import java.util.Scanner;
 
 /**
+ * Lectura de datos por consola. Si el usuario escribe algo inválido,
+ * vuelve a pedir el dato en lugar de cerrar el programa con un error.
+ * IMPORTANTE: crear UNA sola instancia por programa (un solo Scanner sobre System.in).
  *
- * @JK James Rios
+ * @author James Rios
  */
 public class Lectura {
 
