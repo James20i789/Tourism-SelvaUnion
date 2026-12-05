@@ -5,13 +5,18 @@
 package VistaControl;
 
 /**
+ * Punto de entrada del proyecto UnionSelva.
  *
- * @JK James
+ * @author James Rios
  */
 public class Index {
-private static Menu JK = new Menu();
+
     public static void main(String[] args) {
-    JK.validar();
+        try {
+            new Menu().validar();
+        } catch (NoSuchElementException e) {
+            // Ocurre si se corta la entrada de la consola (Ctrl+Z / Ctrl+D)
+            System.out.println("\nEntrada finalizada. Programa cerrado.");
+        }
     }
-   
 }
